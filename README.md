@@ -1,37 +1,11 @@
-## Hi there 👋 I'm Devon
+# Hi, I'm Devon Myers
 
-🎓 Computer Science student at East Carolina University  
-💻 Turning ideas into code  
-🚀 Always building, always learning  
+CS senior at East Carolina University — graduating May 2027 — building toward my first software engineering role.
 
----
-### 🔧 Tools & Tech
-- Languages: Java, C, Python, JavaScript  
-- Web: HTML, CSS  
-- Tools: Git, GitHub, VS Code 
+**Currently:** Launchpad, a full-stack job-search app (React, TypeScript, Java Spring Boot, PostgreSQL, Docker) — in progress.
 
----
+**Recent team work:** Aw Shucks! Plant Care Manager — 5-person team; I owned the farm grid and plant detail view (vanilla JavaScript, Flask, PostgreSQL, REST API).
 
-### 🔭 I’m currently working on
-- Personal projects to strengthen my software development skills  
-- Building a solid portfolio for future internships  
-- Improving my understanding of data structures and systems
+**Tools & tech:** Java, JavaScript, Python, SQL, HTML/CSS, React, Flask, PostgreSQL, Git/GitHub
 
----
-
-### ⚡ Dev Quote
-"Dream it. Build it."
-<!--
-**DevonMyers04/DevonMyers04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+LinkedIn: linkedin.com/in/devonmyers04
