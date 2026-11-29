@@ -25,7 +25,7 @@
 | Project | What it is | Stack | Status |
 | --- | --- | --- | --- |
 | **[Launchpad — AI Job Search OS](https://github.com/DevonMyers04/launchpad-job-os)** | Full-stack job-search command center: track applications through a Saved → Applied → Assessment → Interview → Offer pipeline | React · TypeScript · Java Spring Boot · PostgreSQL · Docker | In progress — backend wired to PostgreSQL (Flyway migrations, Testcontainers tests, CI green) |
-| **Aw Shucks! Plant Care Manager** | Team plant-care web app — farm grid and plant detail view built against the team's REST API and an agreed JSON contract | Flask · PostgreSQL · JavaScript · REST APIs | Fall 2026 course team project (team repo) |
+| **Aw Shucks! Plant Care Manager** | Team plant-care web app — owned the farm grid and plant detail view, shipped cross-file features by Jira story, fixed a race condition (PostgreSQL unique partial index) and a Windows test-suite failure, wrote pytest/jsdom tests | Flask · PostgreSQL · JavaScript · Google Cloud | Fall 2026 course team project (team repo) |
 | **[Quote Wall](https://github.com/DevonMyers04/quote-wall)** | Paper-feel daily quote journal with a watch/read/play backlog tracker | Spring Boot · React · PostgreSQL | In progress |
 
 ## Tech Stack
